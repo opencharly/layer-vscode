@@ -46,7 +46,7 @@ exiting 0 with a semantic version, on both build and deploy scope.
 - `charly.yml` — the `vscode:` candy entity (the `VSCODE_VERSION` /
   `VSCODE_SHA256` vars, the per-distro packages/repo, the Arch tarball `run:`
   step, the `check:` assertions) and the embedded `vscode-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
